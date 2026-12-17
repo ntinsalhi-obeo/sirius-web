@@ -54,6 +54,8 @@
 * Renamed `installation-guide` module to `getting-started`.
 * `studio-maker-guide` module deleted.
 * `user-interface-overview` section deleted.
+- https://github.com/eclipse-sirius/sirius-web/issues/7251[#7251] [doc] Add configuration properties documentation and add tests to ensure all properties are documented.
+A new `configuration-properties` page has been added in the `getting-module`.
 
 
 

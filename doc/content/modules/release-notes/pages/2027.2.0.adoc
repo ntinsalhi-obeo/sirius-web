@@ -34,6 +34,7 @@
 * Renamed `installation-guide` module to `getting-started`.
 * `studio-maker-guide` deleted.
 * `user-interface-overview` section deleted.
+- Configuration properties are now documented in a dedicated page in `Getting Started`, with tests added to ensure that all configuration properties are properly documented.
 
 == Technical details
 
